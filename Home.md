@@ -7,6 +7,8 @@ service mesh 中有个概念叫做边车（sidecar）,在spring cloud中Sidecar�
 service mesh 中数据面由sidecar担当，控制面由其他部分分担
 
 http://gitbook.cn/books/5a1e7dca387c5b4ee351790b/index.html
+***
+
 http://blog.csdn.net/shurenyun/article/details/78864075
 http://www.sohu.com/a/198655597_467759
 http://blog.daocloud.io/cncf-3/
